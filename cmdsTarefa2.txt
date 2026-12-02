@@ -1,0 +1,17 @@
+    1  pwd
+    2  cd teste4lab
+    3  dir
+    4  git commit -m "tarefa 1: adiciona o ficheiro de identificação"
+    5  git add
+    6  git ad ..
+    7  git status
+    8  git add identificao.txt
+    9  git add identificacao.txt
+   10  git commit -m "tarefa 1: adiciona o ficheiro de indentificacao"
+   11  mkdir pasta.js
+   12  mkdir pasta.css
+   13  touch pasta.js/script.js
+   14  echo "//ficheiro de script"
+   15  echo "//ficheiro de script"> script.js
+   16  touch pasta.css/style.css
+   17  history > cmdsTarefa2.txt
