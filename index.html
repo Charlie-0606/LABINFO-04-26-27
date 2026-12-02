@@ -1,0 +1,71 @@
+<!doctype html>
+
+<html lang="pt-PT">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Documento Base - Bootstrap 5.3.8</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+        <div class="container">
+            <a class="navbar-brand" href="#">Nome do Site</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegação">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <section class="p-5 mb-4 bg-body-tertiary rounded-3">
+            <h1 class="display-5 fw-bold">Título principal</h1>
+            <p class="col-md-8 fs-5">Texto introdutório do documento.</p>
+            <a class="btn btn-primary btn-lg" href="#">Botão</a>
+        </section>
+
+        <section id="sobre" class="mb-5">
+            <h2>algo</h2>
+            <p>nada.</p>
+        </section>
+
+        <section id="contacto" class="mb-5">
+            <h2>...</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="nome" class="form-label">Nome</label>
+                    <input type="text" class="form-control" id="nome" placeholder="O seu nome">
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="nome@exemplo.pt">
+                </div>
+                <div class="mb-3">
+                    <label for="mensagem" class="form-label">Mensagem</label>
+                    <textarea class="form-control" id="mensagem" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn btn-success">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="bg-body-tertiary border-top py-3">
+        <div class="container text-center text-body-secondary">
+            &copy; 2026 
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS 5.3.8 (bundle inclui Popper) via CDN (jsDelivr) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
